@@ -24,7 +24,7 @@ import no.nav.aura.envconfig.util.FlywayUtil;
 @TestConfiguration
 public class StandaloneRunnerTestOracleConfig  {
 	private static final Logger logger = LoggerFactory.getLogger(StandaloneRunnerTestOracleConfig.class);
-    static String image = "gvenzl/oracle-free:23.6-slim-faststart";
+    static String image = "gvenzl/oracle-free:23.26.4-slim-faststart";
 
     @SuppressWarnings("resource") // connection is closed in AfterAll
 	@Container
