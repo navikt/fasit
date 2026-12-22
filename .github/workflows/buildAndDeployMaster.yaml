@@ -54,7 +54,7 @@ jobs:
       - name: Build artifact
         run: mvn package -DskipTests=true -B
 
-      - uses: nais/docker-build-push@v0
+      - uses: nais/docker-build-push@v1
         id: docker-build-push
         with:
           team: ${{ env.TEAM }}
